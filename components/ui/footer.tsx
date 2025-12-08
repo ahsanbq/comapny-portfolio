@@ -19,210 +19,41 @@ export default function Footer() {
             alt="Footer illustration"
           />
         </div>
-        <div className="grid grid-cols-2 justify-between gap-12 py-8 sm:grid-rows-[auto_auto] md:grid-cols-4 md:grid-rows-[auto_auto] md:py-12 lg:grid-cols-[repeat(4,minmax(0,140px))_1fr] lg:grid-rows-1 xl:gap-20">
-          {/* 1st block */}
-          <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">Product</h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Features
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Integrations
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Pricing &amp; Plans
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Changelog
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Our method
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  User policy
-                </a>
-              </li>
-            </ul>
-          </div>
-          {/* 2nd block */}
-          <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">Company</h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  About us
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Diversity &amp; Inclusion
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Blog
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Careers
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Financial statements
-                </a>
-              </li>
-            </ul>
-          </div>
-          {/* 3rd block */}
-          <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">Resources</h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Community
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Terms of service
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Report a vulnerability
-                </a>
-              </li>
-            </ul>
-          </div>
-          {/* 4th block */}
-          <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">
-              Content Library
-            </h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Templates
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Tutorials
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Knowledge base
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Learn
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Cookie manager
-                </a>
-              </li>
-            </ul>
-          </div>
-          {/* 5th block */}
-          <div className="col-span-2 md:col-span-4 lg:col-span-1 lg:text-right">
-            <div className="mb-3">
+        
+        {/* Footer content */}
+        <div className="py-12 md:py-16">
+          <div className="mx-auto max-w-3xl text-center">
+            {/* Logo and tagline */}
+            <div className="mb-6 flex justify-center">
               <Logo />
             </div>
-            <div className="text-sm">
-              <p className="mb-3 text-indigo-200/65">
-                © Cruip.com
-                <span className="text-gray-700"> · </span>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Terms
-                </a>
-              </p>
-              <ul className="inline-flex gap-1">
+            
+            <h3 className="mb-3 font-nacelle text-xl font-semibold text-gray-200">
+              Nautilus Software Labs
+            </h3>
+            
+            <p className="mb-6 text-indigo-200/65">
+              Innovating Digital Solutions for the Future
+            </p>
+            
+            <p className="mb-8 text-sm text-indigo-200/50">
+              Delivering cutting-edge software solutions from Bangladesh to global clients. 
+              Specializing in custom software, web development, AI/ML, and enterprise solutions.
+            </p>
+
+            {/* Social links */}
+            <div className="mb-8">
+              <ul className="inline-flex gap-3">
                 <li>
                   <a
-                    className="flex items-center justify-center text-indigo-500 transition hover:text-indigo-400"
-                    href="#0"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-transparent bg-linear-to-b from-gray-800 to-gray-800/60 text-indigo-500 transition hover:border-indigo-500/50 hover:text-indigo-400"
+                    href="https://twitter.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label="Twitter"
                   >
                     <svg
-                      className="h-8 w-8 fill-current"
+                      className="h-5 w-5 fill-current"
                       viewBox="0 0 32 32"
                       xmlns="http://www.w3.org/2000/svg"
                     >
@@ -232,27 +63,31 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    className="flex items-center justify-center text-indigo-500 transition hover:text-indigo-400"
-                    href="#0"
-                    aria-label="Medium"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-transparent bg-linear-to-b from-gray-800 to-gray-800/60 text-indigo-500 transition hover:border-indigo-500/50 hover:text-indigo-400"
+                    href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
                   >
                     <svg
-                      className="h-8 w-8 fill-current"
+                      className="h-5 w-5 fill-current"
                       viewBox="0 0 32 32"
                       xmlns="http://www.w3.org/2000/svg"
                     >
-                      <path d="M23 8H9a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1Zm-1.708 3.791-.858.823a.251.251 0 0 0-.1.241V18.9a.251.251 0 0 0 .1.241l.838.823v.181h-4.215v-.181l.868-.843c.085-.085.085-.11.085-.241v-4.887l-2.41 6.131h-.329l-2.81-6.13V18.1a.567.567 0 0 0 .156.472l1.129 1.37v.181h-3.2v-.181l1.129-1.37a.547.547 0 0 0 .146-.472v-4.749a.416.416 0 0 0-.138-.351l-1-1.209v-.181H13.8l2.4 5.283 2.122-5.283h2.971l-.001.181Z" />
+                      <path d="M11.5 9.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM8 11h3v12H8V11Zm5 0h3v1.5a4 4 0 0 1 3.5-1.5c3.5 0 4.5 2.5 4.5 5.5V23h-3v-6c0-1.5-.5-3-2-3s-2.5 1.5-2.5 3v6h-3V11Z" />
                     </svg>
                   </a>
                 </li>
                 <li>
                   <a
-                    className="flex items-center justify-center text-indigo-500 transition hover:text-indigo-400"
-                    href="#0"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-transparent bg-linear-to-b from-gray-800 to-gray-800/60 text-indigo-500 transition hover:border-indigo-500/50 hover:text-indigo-400"
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label="Github"
                   >
                     <svg
-                      className="h-8 w-8 fill-current"
+                      className="h-5 w-5 fill-current"
                       viewBox="0 0 32 32"
                       xmlns="http://www.w3.org/2000/svg"
                     >
@@ -260,7 +95,41 @@ export default function Footer() {
                     </svg>
                   </a>
                 </li>
+                <li>
+                  <a
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-transparent bg-linear-to-b from-gray-800 to-gray-800/60 text-indigo-500 transition hover:border-indigo-500/50 hover:text-indigo-400"
+                    href="mailto:contact@nautilussoftware.com"
+                    aria-label="Email"
+                  >
+                    <svg
+                      className="h-5 w-5 fill-current"
+                      viewBox="0 0 32 32"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M27 8H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h22c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2Zm0 4-11 7-11-7v-2l11 7 11-7v2Z" />
+                    </svg>
+                  </a>
+                </li>
               </ul>
+            </div>
+
+            {/* Contact info */}
+            <div className="mb-6 flex flex-wrap items-center justify-center gap-4 text-sm text-indigo-200/50">
+              <span>📍 Dhaka, Bangladesh</span>
+              <span className="text-gray-700">•</span>
+              <a 
+                href="mailto:contact@nautilussoftware.com"
+                className="transition hover:text-indigo-400"
+              >
+                📧 contact@nautilussoftware.com
+              </a>
+            </div>
+
+            {/* Copyright */}
+            <div className="border-t border-gray-800 pt-6">
+              <p className="text-sm text-indigo-200/50">
+                © {new Date().getFullYear()} Nautilus Software Labs. All rights reserved.
+              </p>
             </div>
           </div>
         </div>
